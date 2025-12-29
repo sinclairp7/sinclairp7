@@ -1,16 +1,16 @@
-## Hi there 👋
+<h1>Hello World, I'm Payton!
 
-<!--
-**sinclairp7/sinclairp7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h2>About Me</h2>
+- I am an aspiring Cyber Engineer from the University of Arizona. I am graduating with a Bachelors in Cyber Operations with an emphasis on Engineering!
 
-Here are some ideas to get you started:
+<h2>~My Cyber Security Projects:~</h2>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- <b>Practice Utilizing Offensive Cyber Tools and Writing Incident Reports</b>
+  - [Offensive Use of Cyber Tools to Breach Vulnerable System in CyberApolis](https://github.com/sinclairp7/sinclairp7)
+
+
+<h2> Please connect with me!</h2>
+
+- [My Instagram!](https://www.instagram.com/psinclair1/)
+- [My Linkedin!](https://linkedin.com/in/payton-sinclair-4a384b3a3/)
+
