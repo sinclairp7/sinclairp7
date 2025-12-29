@@ -6,7 +6,7 @@
 <h2>~My Cyber Security Projects:~</h2>
 
 - <b>Practice Utilizing Offensive Cyber Tools and Writing Incident Reports</b>
-  - [Offensive Use of Cyber Tools to Breach Vulnerable System in CyberApolis](https://github.com/sinclairp7/sinclairp7)
+  - [Offensive Use of Cyber Tools to Breach Vulnerable System in CyberApolis](https://github.com/sinclairp7/CyberApolis-Water-Company)
 
 
 <h2> Please connect with me!</h2>
