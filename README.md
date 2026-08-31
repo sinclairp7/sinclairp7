@@ -11,6 +11,5 @@
 
 <h2> Please connect with me!</h2>
 
-- [My Instagram!](https://www.instagram.com/psinclair1/)
 - [My Linkedin!](https://linkedin.com/in/payton-sinclair-4a384b3a3/)
 
